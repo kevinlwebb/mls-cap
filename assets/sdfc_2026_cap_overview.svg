@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" role="img" aria-label="MLS 2026 Salary Budget Charge vs Guaranteed Compensation">
+  <rect width="820" height="300" fill="#F8F9FA" rx="8"/>
+  <rect x="0" y="0" width="820" height="5" fill="#003A5D"/>
+  <text x="32" y="42" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="700" fill="#0B1520">2026 MLS Roster Rules: Raw Salary vs. Actual Salary Cap Hit</text>
+  <text x="32" y="64" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" fill="#5A6778">2026 Salary Budget: $6,425,000 · Max Budget Charge: $803,125 · Base GAM: $3,280,000 · Modeled in mls-cap</text>
+
+  <!-- Legend -->
+  <rect x="32" y="80" width="12" height="12" rx="2" fill="#CBD5E1"/>
+  <text x="50" y="90" font-family="Inter, sans-serif" font-size="11.5" fill="#475569">Guaranteed Compensation</text>
+  <rect x="215" y="80" width="12" height="12" rx="2" fill="#003A5D"/>
+  <text x="233" y="90" font-family="Inter, sans-serif" font-size="11.5" fill="#003A5D" font-weight="600">2026 MLS Cap Budget Charge</text>
+
+  <!-- Rows (scale: $10M = 540px) -->
+  <!-- Full DP ($9.33M -> $803k cap hit) -->
+  <text x="210" y="132" text-anchor="end" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#0B1520">Full DP ($9.33M)</text>
+  <rect x="224" y="114" width="504" height="24" rx="3" fill="#CBD5E1"/>
+  <rect x="224" y="114" width="43.4" height="24" rx="3" fill="#003A5D"/>
+  <text x="736" y="131" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#003A5D">$803k hit</text>
+
+  <!-- Second DP ($2.43M -> $803k cap hit) -->
+  <text x="210" y="172" text-anchor="end" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#0B1520">DP #2 ($2.43M)</text>
+  <rect x="224" y="154" width="131.2" height="24" rx="3" fill="#CBD5E1"/>
+  <rect x="224" y="154" width="43.4" height="24" rx="3" fill="#003A5D"/>
+  <text x="364" y="171" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#003A5D">$803k hit</text>
+
+  <!-- TAM Player ($1.35M -> $750k after TAM) -->
+  <text x="210" y="212" text-anchor="end" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#0B1520">TAM Player ($1.35M)</text>
+  <rect x="224" y="194" width="72.9" height="24" rx="3" fill="#CBD5E1"/>
+  <rect x="224" y="194" width="40.5" height="24" rx="3" fill="#1E6091"/>
+  <text x="306" y="211" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#1E6091">$750k after TAM buy-down</text>
+
+  <!-- U22 Initiative ($650k -> $150k / $200k) -->
+  <text x="210" y="252" text-anchor="end" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#0B1520">U22 Initiative ($650k)</text>
+  <rect x="224" y="234" width="35.1" height="24" rx="3" fill="#CBD5E1"/>
+  <rect x="224" y="234" width="10.8" height="24" rx="3" fill="#166534"/>
+  <text x="268" y="251" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#166534">$150k–$200k hit</text>
+
+  <!-- Supplemental ($92k -> $0) -->
+  <text x="210" y="284" text-anchor="end" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#0B1520">Supplemental ($92k)</text>
+  <rect x="224" y="268" width="10" height="20" rx="2" fill="#CBD5E1"/>
+  <text x="244" y="283" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#166534">$0 cap hit (Slots 21–30)</text>
+</svg>

@@ -1,6 +1,14 @@
 # mls-cap
 
+[![PyPI version](https://img.shields.io/pypi/v/mls-cap.svg)](https://pypi.org/project/mls-cap/)
+[![Python versions](https://img.shields.io/pypi/pyversions/mls-cap.svg)](https://pypi.org/project/mls-cap/)
+[![CI](https://github.com/kevinlwebb/mls-cap/actions/workflows/ci.yml/badge.svg)](https://github.com/kevinlwebb/mls-cap/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kevinlwebb/mls-cap/blob/main/notebooks/quickstart.ipynb)
+
 **MLS salary, roster designation, and salary cap compliance Python package and auto-updated dataset framework.**
+
+![2026 MLS Roster Rules: Raw Salary vs. Actual Salary Cap Hit](https://raw.githubusercontent.com/kevinlwebb/mls-cap/main/assets/sdfc_2026_cap_overview.svg)
 
 `mls-cap` models the real Major League Soccer (MLS) Salary Budget and Roster Construction Rules (2025 & 2026) in clean, zero-dependency Python — designed to replace stale MLS salary dumps (like `data-is-plural/mls-salaries`) and pair directly with [American Soccer Analysis's `mls-roster-profiles`](https://github.com/American-Soccer-Analysis/mls-roster-profiles) and [`itscalledsoccer`](https://github.com/American-Soccer-Analysis/itscalledsoccer).
 
@@ -24,14 +32,14 @@ Raw MLSPA guaranteed compensation does **not** equal a club's MLS salary cap hit
 ## Installation
 
 ```bash
-pip install -e .
+pip install mls-cap
 ```
 
 Optional extras for working directly with pandas DataFrames and ASA's `itscalledsoccer`:
 
 ```bash
-pip install -e ".[pandas]"
-pip install -e ".[asa]"
+pip install "mls-cap[pandas]"
+pip install "mls-cap[asa]"
 ```
 
 ## Quickstart
