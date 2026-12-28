@@ -1,0 +1,195 @@
+{
+  "team_name": "San Diego FC",
+  "team_id": "sdfc",
+  "season": 2026,
+  "roster_construction_model": "dp_model",
+  "international_slots": 8,
+  "gam_available": 3280000,
+  "tam_available": 2125000,
+  "source": "Illustrative sample roster compatible with American-Soccer-Analysis/mls-roster-profiles schema",
+  "players": [
+    {
+      "name": "Hirving Lozano",
+      "position": "LW",
+      "age": 30,
+      "base_salary": 6000000,
+      "guaranteed_compensation": 7633333,
+      "slot_type": "senior",
+      "designation": "dp",
+      "is_international": true
+    },
+    {
+      "name": "Anders Dreyer",
+      "position": "RW",
+      "age": 27,
+      "base_salary": 2100000,
+      "guaranteed_compensation": 2434000,
+      "slot_type": "senior",
+      "designation": "dp",
+      "is_international": true
+    },
+    {
+      "name": "Jeppe Tverskov",
+      "position": "DM",
+      "age": 32,
+      "base_salary": 1200000,
+      "guaranteed_compensation": 1350000,
+      "slot_type": "senior",
+      "designation": "tam",
+      "tam_buydown": 546875,
+      "is_international": true
+    },
+    {
+      "name": "Paddy McNair",
+      "position": "CB",
+      "age": 30,
+      "base_salary": 1050000,
+      "guaranteed_compensation": 1150000,
+      "slot_type": "senior",
+      "designation": "tam",
+      "tam_buydown": 450000,
+      "is_international": true
+    },
+    {
+      "name": "Marcus Ingvartsen",
+      "position": "ST",
+      "age": 30,
+      "base_salary": 1000000,
+      "guaranteed_compensation": 1100000,
+      "slot_type": "senior",
+      "designation": "tam",
+      "tam_buydown": 450000,
+      "is_international": true
+    },
+    {
+      "name": "Aníbal Godoy",
+      "position": "CM",
+      "age": 36,
+      "base_salary": 420000,
+      "guaranteed_compensation": 450000,
+      "slot_type": "senior",
+      "designation": "standard",
+      "is_international": false
+    },
+    {
+      "name": "Christopher McVey",
+      "position": "CB",
+      "age": 28,
+      "base_salary": 350000,
+      "guaranteed_compensation": 380000,
+      "slot_type": "senior",
+      "designation": "standard",
+      "is_international": false
+    },
+    {
+      "name": "Onni Valakari",
+      "position": "AM",
+      "age": 26,
+      "base_salary": 300000,
+      "guaranteed_compensation": 320000,
+      "slot_type": "senior",
+      "designation": "standard",
+      "is_international": true
+    },
+    {
+      "name": "Jasper Löffelsend",
+      "position": "RB",
+      "age": 28,
+      "base_salary": 260000,
+      "guaranteed_compensation": 275000,
+      "slot_type": "senior",
+      "designation": "standard",
+      "is_international": false
+    },
+    {
+      "name": "CJ dos Santos",
+      "position": "GK",
+      "age": 25,
+      "base_salary": 210000,
+      "guaranteed_compensation": 225000,
+      "slot_type": "senior",
+      "designation": "standard",
+      "is_international": false
+    },
+    {
+      "name": "Alejandro Alvarado Jr.",
+      "position": "CM",
+      "age": 22,
+      "base_salary": 195000,
+      "guaranteed_compensation": 210000,
+      "slot_type": "senior",
+      "designation": "standard",
+      "is_international": false
+    },
+    {
+      "name": "Emmanuel Boateng",
+      "position": "W",
+      "age": 32,
+      "base_salary": 150000,
+      "guaranteed_compensation": 160000,
+      "slot_type": "senior",
+      "designation": "standard",
+      "is_international": false
+    },
+    {
+      "name": "Alex Mighten",
+      "position": "W",
+      "age": 23,
+      "base_salary": 390000,
+      "guaranteed_compensation": 425000,
+      "slot_type": "senior",
+      "designation": "u22",
+      "is_international": true
+    },
+    {
+      "name": "Tomás Ángel",
+      "position": "ST",
+      "age": 22,
+      "base_salary": 360000,
+      "guaranteed_compensation": 400000,
+      "slot_type": "senior",
+      "designation": "u22",
+      "is_international": true
+    },
+    {
+      "name": "Luca Bombino",
+      "position": "LB",
+      "age": 19,
+      "base_salary": 290000,
+      "guaranteed_compensation": 325000,
+      "slot_type": "senior",
+      "designation": "u22",
+      "is_international": false
+    },
+    {
+      "name": "Manu Duah",
+      "position": "CB",
+      "age": 20,
+      "base_salary": 115000,
+      "guaranteed_compensation": 120000,
+      "slot_type": "supplemental",
+      "designation": "generation_adidas",
+      "is_international": false
+    },
+    {
+      "name": "Willy Kumado",
+      "position": "RB",
+      "age": 23,
+      "base_salary": 92000,
+      "guaranteed_compensation": 95000,
+      "slot_type": "supplemental",
+      "designation": "homegrown",
+      "is_international": false
+    },
+    {
+      "name": "Duran Ferree",
+      "position": "GK",
+      "age": 19,
+      "base_salary": 88025,
+      "guaranteed_compensation": 92000,
+      "slot_type": "supplemental",
+      "designation": "homegrown",
+      "is_international": false
+    }
+  ]
+}
