@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mls-cap"
-version = "0.1.1"
+version = "0.1.2"
 description = "MLS salary, roster designation, and salary cap compliance Python package and auto-updated dataset framework."
 readme = "README.md"
 license = "MIT"

@@ -27,14 +27,16 @@ from mls_cap.rules import (
     DEFAULT_SEASON,
     RULES_2025,
     RULES_2026,
+    RULES_2027,
     RULES_BY_SEASON,
     MLSRuleset,
     RosterConstructionModel,
     RosterModelLimits,
     get_ruleset,
+    register_ruleset,
 )
 
-__version__ = "0.1.1"
+__version__ = "0.1.2"
 
 __all__ = [
     "__version__",
@@ -43,10 +45,12 @@ __all__ = [
     "MLSRuleset",
     "RULES_2025",
     "RULES_2026",
+    "RULES_2027",
     "RULES_BY_SEASON",
     "RosterConstructionModel",
     "RosterModelLimits",
     "get_ruleset",
+    "register_ruleset",
     # Models
     "CapSummary",
     "ComplianceReport",

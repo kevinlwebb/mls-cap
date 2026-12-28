@@ -139,6 +139,44 @@ class TestBudgetCharges(unittest.TestCase):
         )
         self.assertEqual(calculate_budget_charge(gam_player, RULES_2026), 350_000.0)
 
+    def test_rules_2027_and_custom_registration(self) -> None:
+        import json
+        import tempfile
+        from pathlib import Path
+        from mls_cap import MLSRuleset, RULES_2027, RULES_BY_SEASON, get_ruleset, register_ruleset
+
+        r27 = get_ruleset(2027)
+        self.assertEqual(r27, RULES_2027)
+        self.assertEqual(r27.salary_budget, 7_068_000.0)
+        self.assertEqual(r27.max_budget_charge, 883_438.0)
+
+        sample_2028 = {
+            "season": 2028,
+            "salary_budget": 7_600_000.0,
+            "max_budget_charge": 950_000.0,
+            "dp_budget_charge": 950_000.0,
+            "midseason_dp_budget_charge": 475_000.0,
+            "young_dp_charge_u20": 150_000.0,
+            "young_dp_charge_21_23": 200_000.0,
+            "u22_charge_u20": 150_000.0,
+            "u22_charge_21_25": 200_000.0,
+            "tam_buydown_max_threshold": 1_950_000.0,
+            "tam_min_buydown_charge": 150_000.0,
+            "annual_gam": 4_200_000.0,
+            "annual_tam": 2_000_000.0,
+            "senior_min_salary": 135_000.0,
+            "reserve_min_salary": 105_000.0,
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp) / "rules_2028.json"
+            p.write_text(json.dumps(sample_2028), encoding="utf-8")
+            loaded = MLSRuleset.from_json(p)
+        register_ruleset(loaded)
+        try:
+            self.assertEqual(get_ruleset(2028).salary_budget, 7_600_000.0)
+        finally:
+            RULES_BY_SEASON.pop(2028, None)
+
 
 if __name__ == "__main__":
     unittest.main()
