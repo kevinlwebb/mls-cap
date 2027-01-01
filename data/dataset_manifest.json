@@ -1,0 +1,25 @@
+{
+  "updated_at_utc": "2027-01-01T19:27:22.705798+00:00",
+  "sources": {
+    "mls_roster_profiles": {
+      "url": "https://raw.githubusercontent.com/American-Soccer-Analysis/mls-roster-profiles/main/data/roster_profiles.json",
+      "fetched": false
+    },
+    "mlspa_salaries": {
+      "url": "https://raw.githubusercontent.com/kevinwebb/mls-cap/main/data/mlspa_latest.csv",
+      "fetched": false
+    }
+  },
+  "validated_samples": [
+    {
+      "file": "sample_sdfc_roster.json",
+      "team_name": "San Diego FC",
+      "season": 2026,
+      "model": "dp_model",
+      "players": 18,
+      "total_budget_charge": 6329375.0,
+      "remaining_cap_space": 95625.0,
+      "is_compliant": true
+    }
+  ]
+}
